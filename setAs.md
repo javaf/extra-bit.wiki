@@ -1,4 +1,4 @@
-Sets bits as per mask. [:newspaper:] [:blue_book:]
+Set bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 

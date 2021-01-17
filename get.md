@@ -1,4 +1,4 @@
-Gets a Bit. [:newspaper:] [:blue_book:]
+Get a bit. [:newspaper:] [:blue_book:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 

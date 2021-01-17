@@ -1,4 +1,4 @@
-Sets a Bit. [:newspaper:] [:blue_book:]
+Set a bit. [:newspaper:] [:blue_book:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 

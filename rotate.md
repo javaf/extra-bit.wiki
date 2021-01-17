@@ -1,4 +1,4 @@
-Rotates bits. [:newspaper:] [:blue_book:]
+Rotate bits. [:newspaper:] [:blue_book:]
 > Similar: [rotate], [reverse].
 
 <br>

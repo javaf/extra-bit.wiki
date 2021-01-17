@@ -1,4 +1,4 @@
-Gets index of first set bit from MSB. [:newspaper:] [:blue_book:]
+Get index of first set bit from MSB. [:newspaper:] [:blue_book:]
 > Alternatives: [scan], [scanReverse].
 
 <br>

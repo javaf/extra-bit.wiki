@@ -1,4 +1,4 @@
-Toggles a Bit. [:newspaper:] [:blue_book:]
+Toggle a bit. [:newspaper:] [:blue_book:]
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 

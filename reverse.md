@@ -1,4 +1,4 @@
-Reverses all bits. [:newspaper:] [:blue_book:]
+Reverse all bits. [:newspaper:] [:blue_book:]
 > Similar: [rotate], [reverse].
 
 <br>

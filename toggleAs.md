@@ -1,4 +1,4 @@
-Toggles bits as per mask. [:newspaper:] [:blue_book:]
+Toggle bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 

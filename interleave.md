@@ -1,4 +1,4 @@
-Interleaves bits of two int16s. [:newspaper:] [:blue_book:]
+Interleave bits of two int16s. [:newspaper:] [:blue_book:]
 > Similar: [merge], [interleave].
 
 <br>

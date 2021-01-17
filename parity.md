@@ -1,4 +1,4 @@
-Gets n-bit [parity]. [:newspaper:] [:blue_book:]
+Get n-bit [parity]. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
 <br>

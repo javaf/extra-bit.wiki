@@ -1,4 +1,4 @@
-Swaps bit sequences. [:newspaper:] [:blue_book:]
+Swap bit sequences. [:newspaper:] [:blue_book:]
 
 <br>
 

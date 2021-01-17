@@ -1,4 +1,4 @@
-Merges bits as per mask. [:newspaper:] [:blue_book:]
+Merge bits as per mask. [:newspaper:] [:blue_book:]
 > Similar: [merge], [interleave].
 
 <br>
