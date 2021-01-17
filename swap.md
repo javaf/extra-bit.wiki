@@ -1,5 +1,7 @@
 Swaps bit sequences. [:newspaper:] [:blue_book:]
 
+<br>
+
 ```java
 Bit.swap(x, i, j, [n]);
 // x: an int or long

@@ -2,6 +2,8 @@ Toggles a Bit. [:newspaper:] [:blue_book:]
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```java
 Bit.toggle(x, i);
 // x: an int or long

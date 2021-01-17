@@ -1,6 +1,8 @@
 Gets n-bit [parity]. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
+<br>
+
 ```java
 Bit.parity(x, [n]);
 // x: an int or long

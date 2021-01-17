@@ -1,6 +1,8 @@
 Reverses all bits. [:newspaper:] [:blue_book:]
 > Similar: [rotate], [reverse].
 
+<br>
+
 ```java
 Bit.reverse(x);
 // x: an int or long

@@ -2,6 +2,8 @@ Toggles bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```java
 Bit.toggleAs(x, m);
 // x: an int or long

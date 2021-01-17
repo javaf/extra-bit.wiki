@@ -2,6 +2,8 @@ Sets bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```java
 Bit.setAs(x, m, [f]);
 // x: an int or long

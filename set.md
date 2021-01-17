@@ -2,6 +2,8 @@ Sets a Bit. [:newspaper:] [:blue_book:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```java
 Bit.set(x, i, [f]);
 // x: an int or long

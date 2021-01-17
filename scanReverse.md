@@ -1,6 +1,8 @@
 Gets index of first set bit from MSB. [:newspaper:] [:blue_book:]
 > Alternatives: [scan], [scanReverse].
 
+<br>
+
 ```java
 Bit.scanReverse(x);
 // x: an int or long

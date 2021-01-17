@@ -1,5 +1,7 @@
 [Sign extends] [variable bit-width integer]. [:newspaper:] [:blue_book:]
 
+<br>
+
 ```java
 Bit.signExtend(x, [w]);
 // x: variable bit-width integer

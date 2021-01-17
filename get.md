@@ -2,6 +2,8 @@ Gets a Bit. [:newspaper:] [:blue_book:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```java
 Bit.get(x, i);
 // x: an int or long

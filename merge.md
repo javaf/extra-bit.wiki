@@ -1,6 +1,8 @@
 Merges bits as per mask. [:newspaper:] [:blue_book:]
 > Similar: [merge], [interleave].
 
+<br>
+
 ```java
 Bit.merge(x, y, m);
 // x: first int or long

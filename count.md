@@ -1,6 +1,8 @@
 Counts bits set. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
+<br>
+
 ```java
 Bit.count(x);
 // x: an int or long

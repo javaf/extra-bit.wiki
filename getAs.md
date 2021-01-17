@@ -2,6 +2,8 @@ Gets bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```java
 Bit.getAs(x, m);
 // x: an int or long

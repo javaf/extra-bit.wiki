@@ -1,6 +1,8 @@
 Interleaves bits of two int16s. [:newspaper:] [:blue_book:]
 > Similar: [merge], [interleave].
 
+<br>
+
 ```java
 Bit.interleave(x, y);
 // x: first int16
