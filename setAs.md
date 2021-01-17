@@ -31,7 +31,7 @@ Bit.setAs(0x1234, 0x430, 1);
 - [Not method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/set-as
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#setAs(int,int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/set-as
 [set]: https://github.com/nodef/extra-bit/wiki/set
 [setAs]: https://github.com/nodef/extra-bit/wiki/setAs

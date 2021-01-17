@@ -29,5 +29,5 @@ Bit.swap(0x4AAB, 8, 0, 8);
 
 - [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#SwappingBitsXOR)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/swap
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#swap(int,int,int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/swap

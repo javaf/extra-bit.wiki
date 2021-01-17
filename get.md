@@ -30,7 +30,7 @@ Bit.get(6, 2);
 - [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/get
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#get(int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/get
 [get]: https://github.com/nodef/extra-bit/wiki/get
 [getAs]: https://github.com/nodef/extra-bit/wiki/getAs

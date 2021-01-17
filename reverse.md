@@ -28,7 +28,7 @@ Bit.reverse(0x1234);
 - [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/reverse
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#reverse(int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/reverse
 [rotate]: https://github.com/nodef/extra-bit/wiki/rotate
 [reverse]: https://github.com/nodef/extra-bit/wiki/reverse

@@ -29,5 +29,5 @@ Bit.signExtend(4, 3);
 
 [Sign extends]: https://en.wikipedia.org/wiki/Sign_extension
 [variable bit-width integer]: https://en.wikipedia.org/wiki/Variable-length_quantity
-[:newspaper:]: https://npm.runkit.com/@extra-bit/sign-extend
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#signExtend(int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/sign-extend

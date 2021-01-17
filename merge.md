@@ -29,7 +29,7 @@ Bit.merge(0xAAAA, 0xBBBB, 0x3333);
 
 - [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#MaskedMerge)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/merge
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#merge(int,int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/merge
 [merge]: https://github.com/nodef/extra-bit/wiki/merge
 [interleave]: https://github.com/nodef/extra-bit/wiki/interleave

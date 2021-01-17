@@ -32,7 +32,7 @@ Bit.parity(63, 4);
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
-[parity]: https://en.wikipedia.org/wiki/Parity_bit
+[parity]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#parity(int,int)
 [:newspaper:]: https://npm.runkit.com/@extra-bit/parity
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/parity
 [count]: https://github.com/nodef/extra-bit/wiki/count

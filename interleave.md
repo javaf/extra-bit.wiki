@@ -30,7 +30,7 @@ Bit.interleave(0x1234, 0x4321);
 - [Binary magic method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/interleave
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#interleave(int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/interleave
 [merge]: https://github.com/nodef/extra-bit/wiki/merge
 [interleave]: https://github.com/nodef/extra-bit/wiki/interleave

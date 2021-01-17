@@ -32,7 +32,7 @@ Bit.toggle(6, 2);
 - [How do you set, clear, and toggle a single bit?](https://stackoverflow.com/a/47990/1413259)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/toggle
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#toggle(int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/toggle
 [toggle]: https://github.com/nodef/extra-bit/wiki/toggle
 [toggleAs]: https://github.com/nodef/extra-bit/wiki/toggleAs

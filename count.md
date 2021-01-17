@@ -30,7 +30,7 @@ Bit.count(63);
 - [count-bits: @DenQ](https://www.npmjs.com/package/count-bits)
 - [popcnt32: @emilbayes](https://www.npmjs.com/package/popcnt32)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/count
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#count(int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/count
 [count]: https://github.com/nodef/extra-bit/wiki/count
 [parity]: https://github.com/nodef/extra-bit/wiki/parity

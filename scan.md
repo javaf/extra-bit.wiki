@@ -29,7 +29,7 @@ Bit.scan(64);
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 - [count-trailing-zeros: @mikolalysenko](https://www.npmjs.com/package/count-trailing-zeros)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/scan
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#scan(int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/scan
 [scan]: https://github.com/nodef/extra-bit/wiki/scan
 [scanReverse]: https://github.com/nodef/extra-bit/wiki/scanReverse

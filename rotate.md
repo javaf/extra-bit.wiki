@@ -28,7 +28,7 @@ Bit.rotate(0x11112222, -4);
 - [Implementing circular shifts: Circular shift](https://en.wikipedia.org/wiki/Circular_shift#Implementing_circular_shifts)
 - [Rotate: Bitwise operation](https://en.wikipedia.org/wiki/Bitwise_operation#Rotate)
 
-[:newspaper:]: https://npm.runkit.com/@extra-bit/rotate
+[:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#rotate(int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/rotate
 [rotate]: https://github.com/nodef/extra-bit/wiki/rotate
 [reverse]: https://github.com/nodef/extra-bit/wiki/reverse
