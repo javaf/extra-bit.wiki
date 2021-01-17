@@ -1,32 +1,33 @@
-Gets index of first set bit from MSB. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets index of first set bit from MSB. [:newspaper:] [:blue_book:]
 > Alternatives: [scan], [scanReverse].
 
-```javascript
-bit.scanReverse(x);
-// x: an int32
+```java
+Bit.scanReverse(x);
+// x: an int or long
 ```
 
-```javascript
-const bit = require('extra-bit');
+```java
+import io.github.javaf.*;
 
-bit.scanReverse(13);
+Bit.scanReverse(13);
 // 13 (1101 => 3)
 
-bit.scanReverse(5);
+Bit.scanReverse(5);
 // 2 (101 => 2)
 
-bit.scanReverse(1);
+Bit.scanReverse(1);
 // 0 (1 => 0)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [DeBruijn method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)
 
-[:running:]: https://npm.runkit.com/@extra-bit/scan-reverse
-[:vhs:]: https://asciinema.org/a/319598
-[:package:]: https://www.npmjs.com/package/@extra-bit/scan-reverse
-[:moon:]: https://www.npmjs.com/package/@extra-bit/scan-reverse.min
-[:ledger:]: https://unpkg.com/@extra-bit/scan-reverse/
+[:newspaper:]: https://npm.runkit.com/@extra-bit/scan-reverse
+[:blue_book:]: https://github.com/javaf/extra-bit/wiki/scan-reverse
 [scan]: https://github.com/nodef/extra-bit/wiki/scan
 [scanReverse]: https://github.com/nodef/extra-bit/wiki/scanReverse

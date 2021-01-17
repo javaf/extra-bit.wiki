@@ -1,33 +1,34 @@
-Reverses all bits. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Reverses all bits. [:newspaper:] [:blue_book:]
 > Similar: [rotate], [reverse].
 
-```javascript
-bit.reverse(x);
-// x: an int32
+```java
+Bit.reverse(x);
+// x: an int or long
 ```
 
-```javascript
-const bit = require('extra-bit');
+```java
+import io.github.javaf.*;
 
-bit.reverse(0xFFFF0000);
+Bit.reverse(0xFFFF0000);
 // 65535 (0x0000FFFF)
 
-bit.reverse(0x00AABBCC);
+Bit.reverse(0x00AABBCC);
 // 870143232 (0x33DD5500)
 
-bit.reverse(0x1234);
+Bit.reverse(0x1234);
 // 742916096 (0x2C480000)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
-[:running:]: https://npm.runkit.com/@extra-bit/reverse
-[:vhs:]: https://asciinema.org/a/319596
-[:package:]: https://www.npmjs.com/package/@extra-bit/reverse
-[:moon:]: https://www.npmjs.com/package/@extra-bit/reverse.min
-[:ledger:]: https://unpkg.com/@extra-bit/reverse/
+[:newspaper:]: https://npm.runkit.com/@extra-bit/reverse
+[:blue_book:]: https://github.com/javaf/extra-bit/wiki/reverse
 [rotate]: https://github.com/nodef/extra-bit/wiki/rotate
 [reverse]: https://github.com/nodef/extra-bit/wiki/reverse

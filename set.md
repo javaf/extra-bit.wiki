@@ -1,37 +1,38 @@
-Sets a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Sets a Bit. [:newspaper:] [:blue_book:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 
-```javascript
-bit.set(x, i, [f]);
-// x: an int32
+```java
+Bit.set(x, i, [f]);
+// x: an int or long
 // i: bit index
 // f: bit value (1)
 ```
 
-```javascript
-const bit = require('extra-bit');
+```java
+import io.github.javaf.*;
 
-bit.set(6, 0, 1);
+Bit.set(6, 0, 1);
 // 7 (110,0,1 => 111)
 
-bit.set(6, 2, 1);
+Bit.set(6, 2, 1);
 // 6 (110,2,1 => 110)
 
-bit.set(6, 2, 0);
+Bit.set(6, 2, 0);
 // 2 (110,2,0 => 010)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:running:]: https://npm.runkit.com/@extra-bit/set
-[:vhs:]: https://asciinema.org/a/319599
-[:package:]: https://www.npmjs.com/package/@extra-bit/set
-[:moon:]: https://www.npmjs.com/package/@extra-bit/set.min
-[:ledger:]: https://unpkg.com/@extra-bit/set/
+[:newspaper:]: https://npm.runkit.com/@extra-bit/set
+[:blue_book:]: https://github.com/javaf/extra-bit/wiki/set
 [set]: https://github.com/nodef/extra-bit/wiki/set
 [setAs]: https://github.com/nodef/extra-bit/wiki/setAs
 [get]: https://github.com/nodef/extra-bit/wiki/get

@@ -1,34 +1,35 @@
-Gets index of first set bit from LSB. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets index of first set bit from LSB. [:newspaper:] [:blue_book:]
 > Alternatives: [scan], [scanReverse].
 
-```javascript
-bit.scan(x);
-// x: an int32
+```java
+Bit.scan(x);
+// x: an int or long
 ```
 
-```javascript
-const bit = require('extra-bit');
+```java
+import io.github.javaf.*;
 
-bit.scan(7);
+Bit.scan(7);
 // 0 (111 => 0)
 
-bit.scan(12);
+Bit.scan(12);
 // 2 (1100 => 2)
 
-bit.scan(64);
+Bit.scan(64);
 // 6 (1000000 => 6)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Mod37 method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ZerosOnRightModLookup)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 - [count-trailing-zeros: @mikolalysenko](https://www.npmjs.com/package/count-trailing-zeros)
 
-[:running:]: https://npm.runkit.com/@extra-bit/scan
-[:vhs:]: https://asciinema.org/a/319597
-[:package:]: https://www.npmjs.com/package/@extra-bit/scan
-[:moon:]: https://www.npmjs.com/package/@extra-bit/scan.min
-[:ledger:]: https://unpkg.com/@extra-bit/scan/
+[:newspaper:]: https://npm.runkit.com/@extra-bit/scan
+[:blue_book:]: https://github.com/javaf/extra-bit/wiki/scan
 [scan]: https://github.com/nodef/extra-bit/wiki/scan
 [scanReverse]: https://github.com/nodef/extra-bit/wiki/scanReverse

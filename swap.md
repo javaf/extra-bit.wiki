@@ -1,32 +1,33 @@
-Swaps bit sequences. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Swaps bit sequences. [:newspaper:] [:blue_book:]
 
-```javascript
-bit.swap(x, i, j, [n]);
-// x: an int32
+```java
+Bit.swap(x, i, j, [n]);
+// x: an int or long
 // i: first bit index
 // j: second bit index
 // n: bit width (1)
 ```
 
-```javascript
-const bit = require('extra-bit');
+```java
+import io.github.javaf.*;
 
-bit.swap(6, 1, 0);
+Bit.swap(6, 1, 0);
 // 5 (110 => 101)
 
-bit.swap(0x1234, 8, 4, 4);
+Bit.swap(0x1234, 8, 4, 4);
 // 4900 (0x1234 => 0x1324)
 
-bit.swap(0x4AAB, 8, 0, 8);
+Bit.swap(0x4AAB, 8, 0, 8);
 // 43850 (0x4AAB => 0xAB4A)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#SwappingBitsXOR)
 
-[:running:]: https://npm.runkit.com/@extra-bit/swap
-[:package:]: https://www.npmjs.com/package/@extra-bit/swap
-[:moon:]: https://www.npmjs.com/package/@extra-bit/swap.min
-[:vhs:]: https://asciinema.org/a/319612
-[:ledger:]: https://unpkg.com/@extra-bit/swap/
+[:newspaper:]: https://npm.runkit.com/@extra-bit/swap
+[:blue_book:]: https://github.com/javaf/extra-bit/wiki/swap

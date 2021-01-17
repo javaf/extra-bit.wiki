@@ -1,37 +1,38 @@
-Gets n-bit [parity]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets n-bit [parity]. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
-```javascript
-bit.parity(x, [n]);
-// x: an int32
+```java
+Bit.parity(x, [n]);
+// x: an int or long
 // n: number of bits (1)
 ```
 
-```javascript
-const bit = require('extra-bit');
+```java
+import io.github.javaf.*;
 
-bit.parity(7);
+Bit.parity(7);
 // 1 (1,1,1 => 1)
 
-bit.parity(5);
+Bit.parity(5);
 // 0 (1,0,1 => 0)
 
-bit.parity(8, 2);
+Bit.parity(8, 2);
 // 2 (10,00 => 10)
 
-bit.parity(63, 4);
+Bit.parity(63, 4);
 // 12 (11,1111 => 1100)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [parity]: https://en.wikipedia.org/wiki/Parity_bit
-[:running:]: https://npm.runkit.com/@extra-bit/parity
-[:vhs:]: https://asciinema.org/a/319595
-[:package:]: https://www.npmjs.com/package/@extra-bit/parity
-[:moon:]: https://www.npmjs.com/package/@extra-bit/parity.min
-[:ledger:]: https://unpkg.com/@extra-bit/parity/
+[:newspaper:]: https://npm.runkit.com/@extra-bit/parity
+[:blue_book:]: https://github.com/javaf/extra-bit/wiki/parity
 [count]: https://github.com/nodef/extra-bit/wiki/count

@@ -1,36 +1,37 @@
-Gets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
-```javascript
-bit.getAs(x, m);
-// x: an int32
+```java
+Bit.getAs(x, m);
+// x: an int or long
 // m: bit mask
 ```
 
-```javascript
-const bit = require('extra-bit');
+```java
+import io.github.javaf.*;
 
-bit.getAs(6, 4);
+Bit.getAs(6, 4);
 // 4 (110,100 => 100)
 
-bit.getAs(6, 7);
+Bit.getAs(6, 7);
 // 6 (110,111 => 110)
 
-bit.getAs(6, 5);
+Bit.getAs(6, 5);
 // 4 (110,101 => 100)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:running:]: https://npm.runkit.com/@extra-bit/get-as
-[:package:]: https://www.npmjs.com/package/@extra-bit/get-as
-[:moon:]: https://www.npmjs.com/package/@extra-bit/get-as.min
-[:ledger:]: https://unpkg.com/@extra-bit/get-as/
-[:vhs:]: https://asciinema.org/a/337106
+[:newspaper:]: https://npm.runkit.com/@extra-bit/get-as
+[:blue_book:]: https://github.com/javaf/extra-bit/wiki/get-as
 [get]: https://github.com/nodef/extra-bit/wiki/get
 [getAs]: https://github.com/nodef/extra-bit/wiki/getAs
 [set]: https://github.com/nodef/extra-bit/wiki/set
