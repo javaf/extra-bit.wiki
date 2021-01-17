@@ -33,7 +33,7 @@ Bit.setAs(0x1234, 0x430, 1);
 
 [:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#setAs(int,int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/set-as
-[set]: https://github.com/nodef/extra-bit/wiki/set
-[setAs]: https://github.com/nodef/extra-bit/wiki/setAs
-[get]: https://github.com/nodef/extra-bit/wiki/get
-[toggle]: https://github.com/nodef/extra-bit/wiki/toggle
+[set]: https://github.com/javaf/extra-bit/wiki/set
+[setAs]: https://github.com/javaf/extra-bit/wiki/setAs
+[get]: https://github.com/javaf/extra-bit/wiki/get
+[toggle]: https://github.com/javaf/extra-bit/wiki/toggle

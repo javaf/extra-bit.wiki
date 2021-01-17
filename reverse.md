@@ -30,5 +30,5 @@ Bit.reverse(0x1234);
 
 [:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#reverse(int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/reverse
-[rotate]: https://github.com/nodef/extra-bit/wiki/rotate
-[reverse]: https://github.com/nodef/extra-bit/wiki/reverse
+[rotate]: https://github.com/javaf/extra-bit/wiki/rotate
+[reverse]: https://github.com/javaf/extra-bit/wiki/reverse

@@ -34,7 +34,7 @@ Bit.toggleAs(6, 3);
 
 [:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#toggleAs(int,int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/toggle-as
-[toggle]: https://github.com/nodef/extra-bit/wiki/toggle
-[toggleAs]: https://github.com/nodef/extra-bit/wiki/toggleAs
-[get]: https://github.com/nodef/extra-bit/wiki/get
-[set]: https://github.com/nodef/extra-bit/wiki/set
+[toggle]: https://github.com/javaf/extra-bit/wiki/toggle
+[toggleAs]: https://github.com/javaf/extra-bit/wiki/toggleAs
+[get]: https://github.com/javaf/extra-bit/wiki/get
+[set]: https://github.com/javaf/extra-bit/wiki/set

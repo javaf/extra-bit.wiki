@@ -31,5 +31,5 @@ Bit.scan(64);
 
 [:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#scan(int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/scan
-[scan]: https://github.com/nodef/extra-bit/wiki/scan
-[scanReverse]: https://github.com/nodef/extra-bit/wiki/scanReverse
+[scan]: https://github.com/javaf/extra-bit/wiki/scan
+[scanReverse]: https://github.com/javaf/extra-bit/wiki/scanReverse

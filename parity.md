@@ -35,4 +35,4 @@ Bit.parity(63, 4);
 [parity]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#parity(int,int)
 [:newspaper:]: https://npm.runkit.com/@extra-bit/parity
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/parity
-[count]: https://github.com/nodef/extra-bit/wiki/count
+[count]: https://github.com/javaf/extra-bit/wiki/count

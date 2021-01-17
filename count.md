@@ -32,5 +32,5 @@ Bit.count(63);
 
 [:newspaper:]: https://javaf.github.io/extra-bit/io/github/javaf/Bit.html#count(int)
 [:blue_book:]: https://github.com/javaf/extra-bit/wiki/count
-[count]: https://github.com/nodef/extra-bit/wiki/count
-[parity]: https://github.com/nodef/extra-bit/wiki/parity
+[count]: https://github.com/javaf/extra-bit/wiki/count
+[parity]: https://github.com/javaf/extra-bit/wiki/parity
