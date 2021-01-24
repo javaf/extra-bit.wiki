@@ -12,13 +12,13 @@ Bit.count(x);
 import io.github.javaf.*;
 
 Bit.count(7);
-// 3 (111 => 3)
+// 3 (111 ⇒ 3)
 
 Bit.count(12);
-// 2 (1100 => 2)
+// 2 (1100 ⇒ 2)
 
 Bit.count(63);
-// 6 (111111 => 6)
+// 6 (111111 ⇒ 6)
 ```
 
 <br>

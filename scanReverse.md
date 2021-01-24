@@ -12,13 +12,13 @@ Bit.scanReverse(x);
 import io.github.javaf.*;
 
 Bit.scanReverse(13);
-// 13 (1101 => 3)
+// 13 (1101 ⇒ 3)
 
 Bit.scanReverse(5);
-// 2 (101 => 2)
+// 2 (101 ⇒ 2)
 
 Bit.scanReverse(1);
-// 0 (1 => 0)
+// 0 (1 ⇒ 0)
 ```
 
 <br>

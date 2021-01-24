@@ -12,13 +12,13 @@ Bit.signExtend(x, [w]);
 import io.github.javaf.*;
 
 Bit.signExtend(15, 4);
-// -1 (1111 => -1)
+// -1 (1111 ⇒ -1)
 
 Bit.signExtend(3, 3);
-// 3  (011 => 3)
+// 3  (011 ⇒ 3)
 
 Bit.signExtend(4, 3);
-// -4 (100 => -4)
+// -4 (100 ⇒ -4)
 ```
 
 <br>

@@ -7,7 +7,7 @@ Merge bits as per mask. [:newspaper:] [:blue_book:]
 Bit.merge(x, y, m);
 // x: first int or long
 // y: second int or long
-// m: bit mask (0 => from x)
+// m: bit mask (0 ⇒ from x)
 ```
 
 ```java
